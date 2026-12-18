@@ -88,7 +88,7 @@ function jpegDims(b) {
 }
 
 /* ── Contenido ── */
-const URL = { pages: "https://josmart04.github.io/EquipoA_ErnestoInvestingAI/", repo: "https://github.com/JosMart04/EquipoA_ErnestoInvestingAI",
+const URL = { pages: "https://mbaernestocr-tech.github.io/w14-investing-ai-linea-base/", repo: "https://github.com/mbaernestocr-tech/w14-investing-ai-linea-base",
   make: "https://www.figma.com/make/BWA9B3JoRbAWZiVoPSyoBO", site: "https://misty-umber-07813177.figma.site/" };
 const spyP = met(P, "SPY"), spyR = met(RE, "SPY");
 const cuerpo = [];

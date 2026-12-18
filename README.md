@@ -397,7 +397,7 @@ El sitio apunta a **WCAG 2.2 AA**. El **Centro de accesibilidad** (`Alt+Shift+A`
 
 ## Origen, créditos y licencia
 
-Este repositorio es una copia independiente, administrada por separado, del sistema desarrollado por el **Equipo A** del curso de Interacción Humano-Computador (IHC 2026-II, FISI-UNMSM), a partir del material base de **Ernesto D. Cancho-Rodríguez**. Repositorio de referencia: https://github.com/JosMart04/EquipoA_ErnestoInvestingAI. Se conserva el historial de commits original.
+Este repositorio es una copia independiente, administrada por separado, del sistema desarrollado por el **Equipo A** del curso de Interacción Humano-Computador (IHC 2026-II, FISI-UNMSM), a partir del material base de **Ernesto D. Cancho-Rodríguez**. Repositorio de referencia: el repositorio original del equipo. Se conserva el historial de commits original.
 
 El código se desarrolló con asistencia de IA (Claude Code y Codex), declarada en [`docs/ia/DECLARACION_USO_IA.md`](docs/ia/DECLARACION_USO_IA.md); los prompts literales están en [`PROMPTS_USADOS.md`](PROMPTS_USADOS.md).
 

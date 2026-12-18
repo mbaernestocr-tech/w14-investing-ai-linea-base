@@ -109,7 +109,7 @@ const CASO = { adelante: "Adelante", atras: "Atrás", copiar_enlace: "Copiar enl
   idioma: "idioma", marcador: "marcador", recarga: "recarga", ruta_invalida: "ruta inválida" };
 
 /* ── Documento ── */
-const URL_SITIO = "https://josmart04.github.io/EquipoA_ErnestoInvestingAI/", URL_REPO = "https://github.com/JosMart04/EquipoA_ErnestoInvestingAI";
+const URL_SITIO = "https://mbaernestocr-tech.github.io/w14-investing-ai-linea-base/", URL_REPO = "https://github.com/mbaernestocr-tech/w14-investing-ai-linea-base";
 const cuerpo = [
   h1("Resumen"),
   p("Este documento cierra el proyecto Ernesto Investing AI en la Semana 14. La Spec W14 pidió cuatro cosas: completar lo pendiente, cubrir todos los bloques funcionales con calidad pareja, hacer explícito el modelo conceptual y lograr una web que se comporte como web, midiendo antes y después."),
@@ -191,7 +191,7 @@ const cuerpo = [
   ...figuras([["docs/capturas/w14/antes/trading-1366.png", 300, "Antes"], ["docs/capturas/w14/despues/trading-1366.png", 300, "Después: «SIMULACIÓN» visible"]], "Trading simulado."),
 
   h1("10. Veracidad, pruebas con personas y uso de IA"),
-  vineta(["Pruebas con personas: ", { bold: true }], "no se hicieron en la Semana 14 (decisión de Josué, D-27); se declara en docs/pruebas-personas.md con un protocolo por si se hacen."),
+  vineta(["Pruebas con personas: ", { bold: true }], "no se hicieron en la Semana 14 (decisión del coordinador, D-27); se declara en docs/pruebas-personas.md con un protocolo por si se hacen."),
   vineta(["Pruebas automáticas: ", { bold: true }], `${ent(PRUEBAS_UNIT)} archivos de pruebas unitarias y ${ent(E2E)} de E2E con Playwright y axe; ningún PR se fusionó sin la CI en verde.`),
   vineta(["Uso de IA: ", { bold: true }], "Claude Code (Claude Opus 5.5) desarrolló la versión final bajo la coordinación del equipo; los prompts literales están en PROMPTS_USADOS.md y la declaración en docs/ia/DECLARACION_USO_IA.md."),
   vineta(["Créditos: ", { bold: true }], "material base y datos sintéticos del docente (CC BY 4.0); datos reales de Yahoo Finance con fines educativos. No es asesoría de inversión.")

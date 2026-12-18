@@ -4,7 +4,7 @@ Copiar y pegar **completos**. Van en el estilo ESLBHP del profesor (etiquetas `r
 
 | Orden | Cuándo | Herramienta | Prompt |
 |---|---|---|---|
-| 0 | Lun 13:30 | Josué (PowerShell) | Preparar el repo: PLAN_MAESTRO §15.1 |
+| 0 | Lun 13:30 | El coordinador (PowerShell) | Preparar el repo: PLAN_MAESTRO §15.1 |
 | 1 | Lun 14:00 | **Claude Code · Fable 5.2 · modo Plan** | **CC-F-01** |
 | 2 | Lun 14:00 | **Codex · GPT-6 Astra** | **CX-01** |
 | 3 | Mar 09:00 | Claude Code · Opus 5.5 | **CC-O-01** (relevo) |
@@ -37,7 +37,7 @@ Dominas HTML, CSS y JavaScript sin frameworks, accesibilidad WCAG 2.2 AA, visual
 Eres riguroso: no das nada por hecho sin evidencia ejecutada.
   </role>
   <context>
-- Repositorio: JosMart04/EquipoA_ErnestoInvestingAI (esta carpeta). Lee primero CLAUDE.md.
+- Repositorio: <cuenta-del-equipo>/EquipoA_ErnestoInvestingAI (esta carpeta). Lee primero CLAUDE.md.
 - Fuente de verdad, en este orden: docs/contexto/GUIA_PROFESOR_S13.pdf (la guía; léela COMPLETA), docs/contexto/PLAN_MAESTRO.md (léelo COMPLETO: decisiones D-01 a D-15, requisitos R-*, contrato §5, arquitectura §4, algoritmos §7, diseño §8, accesibilidad §9, i18n §10, propiedad de rutas §13.2, cronograma §14, protocolo §15).
 - Código base del profesor: index.html, watchlist.html, trading.html, leaderboard.html, 5 páginas stub, js/common.js, js/stub.js, css/styles.css; data/ con 13 JSON que NUNCA se modifican.
 - HOY (lunes 16-nov-2026) es tu ÚNICO día de trabajo. Desde mañana continúa Claude Code con Opus 5.5, que retomará leyendo docs/plan/PLAN_IMPLEMENTACION.md y docs/ia/HANDOFF.md. Tu plan debe ser lo bastante detallado para que otro modelo lo ejecute sin ambigüedad.
@@ -108,7 +108,7 @@ Eres un ingeniero de datos y de machine learning financiero, riguroso con la val
 Escribes Python 3.12 limpio, reproducible y probado.
   </role>
   <context>
-- Repositorio: JosMart04/EquipoA_ErnestoInvestingAI. Lee primero AGENTS.md.
+- Repositorio: <cuenta-del-equipo>/EquipoA_ErnestoInvestingAI. Lee primero AGENTS.md.
 - Fuente de verdad: docs/contexto/GUIA_PROFESOR_S13.pdf y docs/contexto/PLAN_MAESTRO.md (lee COMPLETAS las §1–6, §11, §13–17 y el Anexo B).
 - Tu frente: F6 (pipeline real). Más adelante, F7 (pruebas), F8 (auditoría), F9 (informe) y F12 (video).
 - Tus rutas: pipeline/, data_real/, tools/validar_contrato.py, tests/fixtures/, .github/workflows/actualizar-datos.yml.
@@ -269,7 +269,7 @@ Pega **literal el prompt P08 de la guía** y, debajo:
 5. docs/guia-usuario/accesibilidad.md: guía de uso de cada modalidad y de los atajos.
   </task>
   <constraints>Nada inventado: cada afirmación debe salir del repo, de la bitácora o de la ejecución. Cifras verificables. El texto que se entrega no debe exceder 12 páginas.</constraints>
-  <output>Los archivos y el PDF, más un 📨 a Josué con la lista de lo que falta revisar a mano.</output>
+  <output>Los archivos y el PDF, más un 📨 al coordinador con la lista de lo que falta revisar a mano.</output>
   <verification>Abrir el PDF y contar las páginas; comprobar que los enlaces funcionan y que cada captura corresponde a la versión final.</verification>
 </prompt>
 ```
@@ -305,7 +305,7 @@ Pega **literal el prompt P08 de la guía** y, debajo:
 5. Copia este prompt literal en docs/ia/prompts/CX.md.
   </task>
   <constraints>Sin secretos en el repo. Las cifras que se mencionen deben coincidir con lo que se ve en pantalla.</constraints>
-  <output>video/S13_EquipoA_Video.mp4 + .srt, fuera del repo, y el enlace en el README cuando Josué lo suba.</output>
+  <output>video/S13_EquipoA_Video.mp4 + .srt, fuera del repo, y el enlace en el README cuando el coordinador lo suba.</output>
   <verification>Ver el video completo; comprobar que los subtítulos están sincronizados y que la duración es de 3 a 4 minutos.</verification>
 </prompt>
 ```
